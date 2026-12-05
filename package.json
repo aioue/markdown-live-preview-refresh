@@ -1,0 +1,66 @@
+{
+  "name": "markdown-live-preview-refresh",
+  "displayName": "Markdown Live Preview Refresh",
+  "description": "Cursor workaround: refreshes the Markdown editor Preview when the file changes on disk.",
+  "version": "0.1.0",
+  "publisher": "aioue",
+  "license": "MIT",
+  "icon": "images/icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aioue/markdown-live-preview-refresh.git"
+  },
+  "bugs": {
+    "url": "https://github.com/aioue/markdown-live-preview-refresh/issues"
+  },
+  "homepage": "https://github.com/aioue/markdown-live-preview-refresh#readme",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "keywords": [
+    "cursor",
+    "markdown",
+    "preview",
+    "refresh",
+    "reload",
+    "agent",
+    "workaround"
+  ],
+  "extensionKind": [
+    "ui"
+  ],
+  "capabilities": {
+    "virtualWorkspaces": {
+      "supported": false,
+      "description": "Only files on the local disk (file: scheme) are refreshed."
+    },
+    "untrustedWorkspaces": {
+      "supported": true
+    }
+  },
+  "main": "./extension.js",
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "contributes": {
+    "configuration": {
+      "title": "Markdown Live Preview Refresh",
+      "properties": {
+        "cursorMarkdownPreviewRefresh.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Refresh Cursor's Markdown editor Preview when the file changes on disk."
+        },
+        "cursorMarkdownPreviewRefresh.debounceMs": {
+          "type": "number",
+          "default": 300,
+          "minimum": 0,
+          "description": "Wait this long after the last change before refreshing, so a burst of writes refreshes once."
+        }
+      }
+    }
+  }
+}
