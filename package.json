@@ -2,7 +2,7 @@
   "name": "markdown-live-preview-refresh",
   "displayName": "Markdown Live Preview Refresh",
   "description": "Cursor workaround: refreshes the Markdown editor Preview when the file changes on disk.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "publisher": "aioue",
   "license": "MIT",
   "icon": "images/icon.png",

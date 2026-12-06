@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1
+
+- New icon. No change to the extension's behaviour.
+
 ## 0.1.0
 
 First public release.
